@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Story of Bengal — Scenes 015–044 (Prehistory to Gupta Era)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+      background: #090b10;
+      color: #f3efe6;
+      min-height: 100vh;
+      padding: 18px 14px 48px;
+      display: flex;
+      justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 1120px; }
+    .kicker { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #e4c68d; margin-bottom: 4px; }
+    h1 { font-size: clamp(20px, 5vw, 30px); font-weight: 700; color: #fbf7ee; margin-bottom: 8px; }
+    .sub { font-size: 13px; color: #a7adbc; margin-bottom: 16px; line-height: 1.5; }
+    .player-shell {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,255,255,0.08);
+    }
+    video { width: 100%; height: 100%; display: block; background: #000; }
+    .actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      flex: 1 1 200px;
+      display: inline-flex; justify-content: center; align-items: center;
+      padding: 12px 16px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      text-decoration: none; text-align: center;
+    }
+    .btn-primary { background: linear-gradient(135deg, #d4a654, #9f7027); color: #0b0d12; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border: 1px solid rgba(228,198,141,0.35); color: #f3efe6; }
+    h2 { font-size: 16px; color: #e4c68d; margin: 26px 0 12px; letter-spacing: 0.04em; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .card:hover, .card:active { border-color: rgba(228,198,141,0.55); background: rgba(228,198,141,0.09); }
+    .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #141821; }
+    .card-body { padding: 9px 11px 11px; }
+    .card-meta { font-size: 11px; color: #e4c68d; margin-bottom: 3px; }
+    .card-title { font-size: 13px; font-weight: 600; color: #f3efe6; line-height: 1.3; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">The Story of Bengal · Scenes 015–044 · 30 New Scenes · 04:00 Preview Reel</div>
+    <h1>Prehistory → Austroasiatic / Dravidian → Indo-Aryan → Maurya → Gupta</h1>
+    <div class="sub">Tap any scene card below to jump directly to it inside the 4-minute continuous reel. All 30 individual 1080p/24fps master clips are saved locally in <code>05_MOTION_CLIPS/</code> ready for your Bengali narration.</div>
+
+    <div class="player-shell">
+      <video id="videoPlayer" controls playsinline preload="metadata" poster="./scenes_15_44/scene_033_pundranagara_mahasthangarh.jpg">
+        <source src="./the_story_of_bengal_15_44_reel_720p.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="./the_story_of_bengal_15_44_reel_720p.mp4" download="THE_STORY_OF_BENGAL_SCENES_15_44_720p.mp4">⬇ Download 4-min Reel (720p)</a>
+      <a class="btn btn-secondary" href="./scenes-01-10-narrated.html">← Scenes 001–010 Narrated</a>
+    </div>
+
+    <h2>All 30 Scenes (Tap to Play)</h2>
+    <div class="grid" id="grid"></div>
+  </div>
+  <script>
+    const scenes = [
+      ["015", "~6500 BCE", "Prehistoric Grasslands & Hunters", "scene_015_prehistoric_grasslands"],
+      ["016", "~6000 BCE", "River Shoals Fishing", "scene_016_river_shoals_fishing"],
+      ["017", "~5500 BCE", "Seasonal Camp at Dusk", "scene_017_seasonal_camp_dusk"],
+      ["018", "~5500 BCE", "Lalmai Fossil-Wood Quarry", "scene_018_fossil_wood_quarry"],
+      ["019", "~5000 BCE", "Stabilizing Coastline", "scene_019_stabilizing_coastline"],
+      ["020", "~5000 BCE", "Wild Rice Marshes (Observer)", "scene_020_wild_rice_marshes"],
+      ["021", "~3500 BCE", "Neolithic River Terrace", "scene_021_neolithic_river_terrace"],
+      ["022", "~2500 BCE", "Early Rice Fields", "scene_022_early_rice_fields"],
+      ["023", "~1800 BCE", "Chalcolithic Village (Observer)", "scene_023_chalcolithic_settlement"],
+      ["024", "~1500 BCE", "Terracotta Open-Pit Kiln", "scene_024_terracotta_kiln"],
+      ["025", "~1400 BCE", "Bead & Copper Workshop", "scene_025_craft_workshop"],
+      ["026", "~1200 BCE", "River Trade Confluence", "scene_026_river_trade_confluence"],
+      ["027", "~1100 BCE", "Diverse Communities (Austroasiatic/Dravidian)", "scene_027_diverse_communities"],
+      ["028", "~900 BCE", "Early Iron Smelting", "scene_028_early_iron_smelting"],
+      ["029", "~800 BCE", "Wari-Bateshwar Precursor", "scene_029_wari_bateshwar_precursor"],
+      ["030", "~700 BCE", "Semi-Precious Bead Trade", "scene_030_bead_trade"],
+      ["031", "~650 BCE", "Indo-Aryan Crossroads (Observer)", "scene_031_cultural_crossroads"],
+      ["032", "~600 BCE", "Dawn of Mahajanapadas", "scene_032_dawn_mahajanapadas"],
+      ["033", "~450 BCE", "Pundranagara (Mahasthangarh)", "scene_033_pundranagara_mahasthangarh"],
+      ["034", "~400 BCE", "Gangaridai River Fleet", "scene_034_gangaridai_river_fleet"],
+      ["035", "~270 BCE", "Mauryan Brahmi Inscription (Observer)", "scene_035_mauryan_brahmi_inscription"],
+      ["036", "~250 BCE", "Wari-Bateshwar Emporium", "scene_036_wari_bateshwar_emporium"],
+      ["037", "~100 BCE", "Chandraketugarh Port & Art", "scene_037_chandraketugarh_port"],
+      ["038", "~100 CE", "Tamralipti Seaport", "scene_038_tamralipti_port"],
+      ["039", "~200 CE", "Early Buddhist Sangha", "scene_039_early_buddhist_sangha"],
+      ["040", "~350 CE", "Samudragupta's Frontier", "scene_040_samudragupta_frontier"],
+      ["041", "~450 CE", "Gupta Copperplate Grant", "scene_041_gupta_copperplate_grant"],
+      ["042", "~470 CE", "Rural Gupta Bengal", "scene_042_rural_gupta_bengal"],
+      ["043", "~410 CE", "Faxian at Tamralipti", "scene_043_faxian_tamralipti"],
+      ["044", "~525 CE", "Independent Vanga (Observer)", "scene_044_independent_vanga_kingdom"],
+    ];
+    const grid = document.getElementById('grid');
+    const video = document.getElementById('videoPlayer');
+    scenes.forEach(([num, era, title, stem], idx) => {
+      const t = idx * 8;
+      const mm = String(Math.floor(t / 60)).padStart(2, '0');
+      const ss = String(t % 60).padStart(2, '0');
+      const div = document.createElement('div');
+      div.className = 'card';
+      div.innerHTML = `<img loading="lazy" src="./scenes_15_44/${stem}.jpg" alt="Scene ${num}" /><div class="card-body"><div class="card-meta">${mm}:${ss} · Scene ${num} · ${era}</div><div class="card-title">${title}</div></div>`;
+      div.onclick = () => { video.currentTime = t; video.play().catch(()=>{}); window.scrollTo({top: 0, behavior: 'smooth'}); };
+      grid.appendChild(div);
+    });
+  </script>
+</body>
+</html>
