@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Story of Bengal — Scenes 045–074 (Gauda, Matsyanyaya &amp; Pala Empire)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+      background: #090b10;
+      color: #f3efe6;
+      min-height: 100vh;
+      padding: 18px 14px 48px;
+      display: flex;
+      justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 1120px; }
+    .kicker { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #e4c68d; margin-bottom: 4px; }
+    h1 { font-size: clamp(20px, 5vw, 30px); font-weight: 700; color: #fbf7ee; margin-bottom: 8px; }
+    .sub { font-size: 13px; color: #a7adbc; margin-bottom: 16px; line-height: 1.5; }
+    .player-shell {
+      width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px;
+      overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,255,255,0.08);
+    }
+    video { width: 100%; height: 100%; display: block; background: #000; }
+    .actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      flex: 1 1 200px; display: inline-flex; justify-content: center; align-items: center;
+      padding: 12px 16px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; text-align: center;
+    }
+    .btn-primary { background: linear-gradient(135deg, #d4a654, #9f7027); color: #0b0d12; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border: 1px solid rgba(228,198,141,0.35); color: #f3efe6; }
+    h2 { font-size: 16px; color: #e4c68d; margin: 26px 0 12px; letter-spacing: 0.04em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+    .card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 10px; overflow: hidden; cursor: pointer; transition: border-color 0.15s, background 0.15s;
+    }
+    .card:hover, .card:active { border-color: rgba(228,198,141,0.55); background: rgba(228,198,141,0.09); }
+    .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #141821; }
+    .card-body { padding: 9px 11px 11px; }
+    .card-meta { font-size: 11px; color: #e4c68d; margin-bottom: 3px; }
+    .card-title { font-size: 13px; font-weight: 600; color: #f3efe6; line-height: 1.3; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">The Story of Bengal · Scenes 045–074 · 30 New Scenes · Enhanced Motion Engine</div>
+    <h1>Jayanaga → Shashanka → Matsyanyaya → Pala Empire (550–1090 CE)</h1>
+    <div class="sub">Tap any scene card below to jump directly to it inside the 4-minute continuous reel. Includes animated river ripples, fire embers, drifting mist, sunlit dust motes, Himalayan snow, and rotated Time Observer postures.</div>
+
+    <div class="player-shell">
+      <video id="videoPlayer" controls playsinline preload="metadata" poster="./scenes_45_74/scene_063_somapura_mahavihara.jpg">
+        <source src="./the_story_of_bengal_45_74_reel_720p.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="./the_story_of_bengal_45_74_reel_720p.mp4" download="THE_STORY_OF_BENGAL_SCENES_45_74_720p.mp4">⬇ Download 4-min Reel (720p)</a>
+      <a class="btn btn-secondary" href="./scenes-15-44.html">← Scenes 015–044</a>
+    </div>
+
+    <h2>All 30 Scenes (Tap to Play)</h2>
+    <div class="grid" id="grid"></div>
+  </div>
+  <script>
+    const scenes = [
+      ["045", "~550 CE", "Late Gupta Decline (Observer Seated)", "scene_045_late_gupta_decline"],
+      ["046", "~570 CE", "Early Gauda Countryside", "scene_046_early_gauda_countryside"],
+      ["047", "~585 CE", "Karnasuvarna Foundations", "scene_047_karnasuvarna_foundations"],
+      ["048", "~593 CE", "King Jayanaga of Gauda", "scene_048_king_jayanaga_gauda"],
+      ["049", "~600 CE", "King Shashanka's Court", "scene_049_shashanka_court"],
+      ["050", "~615 CE", "Gauda Gold Coinage", "scene_050_gauda_gold_coinage"],
+      ["051", "~620 CE", "Raktamrittika Mahavihara (Observer OTS)", "scene_051_raktamrittika_mahavihara"],
+      ["052", "~615 CE", "Gauda Army on the March", "scene_052_gauda_army_march"],
+      ["053", "~625 CE", "Solar Calendar Scholars", "scene_053_bengal_calendar_scholars"],
+      ["054", "~638 CE", "Xuanzang Arriving in Bengal", "scene_054_xuanzang_arrival"],
+      ["055", "~638 CE", "Samatata & Mainamati Stupas", "scene_055_samatata_mainamati_stupas"],
+      ["056", "~638 CE", "Karnasuvarna at Dusk", "scene_056_karnasuvarna_dusk"],
+      ["057", "~645 CE", "Fragmented Borderlands (Observer Walking)", "scene_057_fragmented_bengal"],
+      ["058", "~648 CE", "Storm Over Gauda", "scene_058_storm_over_gauda"],
+      ["059", "~700 CE", "Era of Matsyanyaya", "scene_059_matsyanyaya_anarchy"],
+      ["060", "~750 CE", "Torchlit Elders' Assembly", "scene_060_elders_assembly_torches"],
+      ["061", "~756 CE", "Coronation of Gopala (Observer Profile)", "scene_061_coronation_of_gopala"],
+      ["062", "~800 CE", "Imperial Court of Dharmapala", "scene_062_dharmapala_imperial_court"],
+      ["063", "~800 CE", "Somapura Mahavihara (Paharpur)", "scene_063_somapura_mahavihara"],
+      ["064", "~800 CE", "Paharpur Terracotta Plaques (Observer Crouched)", "scene_064_paharpur_terracotta_plaques"],
+      ["065", "~810 CE", "Pala Illuminated Manuscripts", "scene_065_pala_manuscripts"],
+      ["066", "~835 CE", "Reign of Devapala & Envoys", "scene_066_devapala_court"],
+      ["067", "~845 CE", "Pala Bronze Sculpture Foundry", "scene_067_pala_bronze_foundry"],
+      ["068", "~851 CE", "Passing of Devapala (Twilight)", "scene_068_devapala_passing_twilight"],
+      ["069", "~988 CE", "Mahipala I's Restoration", "scene_069_mahipala_restoration"],
+      ["070", "~1035 CE", "Atisha Dipankara Teaching (Observer Walking)", "scene_070_atisha_teaching"],
+      ["071", "~1040 CE", "Atisha's Himalayan Journey", "scene_071_atisha_himalayan_journey"],
+      ["072", "~1050 CE", "Pala Agrarian Village Life", "scene_072_pala_village_life"],
+      ["073", "~1070 CE", "Kaivarta Rebellion in Varendra", "scene_073_kaivarta_rebellion"],
+      ["074", "~1090 CE", "Ramapala's Ramavati (Observer Parapet)", "scene_074_ramapala_restoration"],
+    ];
+    const grid = document.getElementById('grid');
+    const video = document.getElementById('videoPlayer');
+    scenes.forEach(([num, era, title, stem], idx) => {
+      const t = idx * 8;
+      const mm = String(Math.floor(t / 60)).padStart(2, '0');
+      const ss = String(t % 60).padStart(2, '0');
+      const div = document.createElement('div');
+      div.className = 'card';
+      div.innerHTML = `<img loading="lazy" src="./scenes_45_74/${stem}.jpg" alt="Scene ${num}" /><div class="card-body"><div class="card-meta">${mm}:${ss} · Scene ${num} · ${era}</div><div class="card-title">${title}</div></div>`;
+      div.onclick = () => { video.currentTime = t; video.play().catch(()=>{}); window.scrollTo({top: 0, behavior: 'smooth'}); };
+      grid.appendChild(div);
+    });
+  </script>
+</body>
+</html>
