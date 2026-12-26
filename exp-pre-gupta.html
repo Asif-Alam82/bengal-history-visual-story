@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Story of Bengal — Pre-Gupta Expansion Pack (Maurya, Shunga, Kanva, Gupta &amp; Bengal Culture)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+      background: #090b10; color: #f3efe6; min-height: 100vh;
+      padding: 18px 14px 48px; display: flex; justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 1120px; }
+    .kicker { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #e4c68d; margin-bottom: 4px; }
+    h1 { font-size: clamp(20px, 5vw, 30px); font-weight: 700; color: #fbf7ee; margin-bottom: 8px; }
+    .sub { font-size: 13px; color: #a7adbc; margin-bottom: 16px; line-height: 1.55; }
+    .player-shell {
+      width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px;
+      overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,255,255,0.08);
+    }
+    video { width: 100%; height: 100%; display: block; background: #000; }
+    .actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      flex: 1 1 200px; display: inline-flex; justify-content: center; align-items: center;
+      padding: 12px 16px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; text-align: center;
+    }
+    .btn-primary { background: linear-gradient(135deg, #d4a654, #9f7027); color: #0b0d12; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border: 1px solid rgba(228,198,141,0.35); color: #f3efe6; }
+    h2 { font-size: 16px; color: #e4c68d; margin: 26px 0 12px; letter-spacing: 0.04em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+    .card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 10px; overflow: hidden; cursor: pointer; transition: border-color 0.15s, background 0.15s;
+    }
+    .card:hover, .card:active { border-color: rgba(228,198,141,0.55); background: rgba(228,198,141,0.09); }
+    .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #141821; }
+    .card-body { padding: 10px 12px 13px; }
+    .card-meta { font-size: 11px; color: #e4c68d; margin-bottom: 3px; }
+    .card-title { font-size: 14px; font-weight: 700; color: #f3efe6; line-height: 1.3; margin-bottom: 6px; }
+    .card-desc { font-size: 12.5px; color: #c7ccd8; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">The Story of Bengal · Dynasty &amp; Culture Expansion Pack · 8 New Scenes</div>
+    <h1>Maurya, Ashoka (Kalinga War), Shunga, Kanva, Gupta &amp; Bengal Culture</h1>
+    <div class="sub">প্রতিটি দৃশ্যে ভিন্ন ভিন্ন ঐতিহাসিক স্থান, স্থাপত্য ও রাজার আলাদা চেহারা রাখা হয়েছে—কোনো প্রাসাদ বা মুখাবয়ব পুনরাবৃত্তি করা হয়নি। নিচের যেকোনো কার্ডে ট্যাপ করলে ৬৪-সেকেন্ডের রিলে সেই দৃশ্যে সরাসরি চলে যাবে।</div>
+
+    <div class="player-shell">
+      <video id="videoPlayer" controls playsinline preload="metadata" poster="./exp_pre_gupta/exp_08_bengal_culture_agri_religion_trade.jpg">
+        <source src="./the_story_of_bengal_exp_pre_gupta_720p.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="./the_story_of_bengal_exp_pre_gupta_720p.mp4" download="THE_STORY_OF_BENGAL_EXP_PRE_GUPTA_720p.mp4">⬇ Download Expansion Reel (720p)</a>
+      <a class="btn btn-secondary" href="./scenes-88-117.html">← Scenes 088–117 (Sultanate)</a>
+    </div>
+
+    <h2>All 8 Expansion Scenes (Tap to Play)</h2>
+    <div class="grid" id="grid"></div>
+  </div>
+  <script>
+    const scenes = [
+      ["EXP 01", "খ্রি.পূ. ৩২১–২৭৩", "চন্দ্রগুপ্ত মৌর্য ও বিন্দুসার (পাটলিপুত্র)", "exp_01_chandragupta_bindusara", "মৌর্য সাম্রাজ্যের প্রতিষ্ঠাতা চন্দ্রগুপ্ত মৌর্য ও তাঁর পুত্র বিন্দুসারের সময় পাটলিপুত্রের কাঠ ও পাথরের খোলা ছাদে সাম্রাজ্যের মানচিত্র ও প্রশাসন পর্যালোচনা।"],
+      ["EXP 02", "খ্রি.পূ. ২৬১", "সম্রাট অশোক ও কলিঙ্গ যুদ্ধের পরের মুহূর্ত", "exp_02_ashoka_kalinga_war", "ধৌলির পাহাড়ি প্রান্তরে কলিঙ্গ যুদ্ধের ভয়াবহ ক্ষয়ক্ষতির পর অনুতপ্ত ও স্তব্ধ সম্রাট অশোক—যেখানে থেকেই শুরু হয় তাঁর অহিংসার পথে যাত্রা।"],
+      ["EXP 03", "খ্রি.পূ. ২৫০", "অশোকের ধর্ম অনুশাসন ও সিংহ-স্তম্ভ", "exp_03_ashoka_dharma_edicts", "যুদ্ধ ত্যাগের পর প্রবীণ ও শান্ত সম্রাট অশোক প্রাকৃতিক প্রান্তরে নতুন প্রতিষ্ঠিত সিংহ-শীর্ষ স্তম্ভের পাশে ভিক্ষু ও সাধারণ মানুষের সঙ্গে ধম্ম ও অহিংসার বাণী ভাগ করে নিচ্ছেন।"],
+      ["EXP 04", "খ্রি.পূ. ১৮৫–৭৩", "শুঙ্গ রাজবংশ ও পোড়ামাটির শিল্প", "exp_04_shunga_dynasty_terracotta", "মৌর্য-পরবর্তী শুঙ্গ আমলে খোদাই করা পাথরের তোরণঘেরা বাজারে বাংলায় জনপ্রিয় পোড়ামাটির ফলক (টেরাকোটা) ও নাগরিক শিল্পকলার বিকাশ।"],
+      ["EXP 05", "খ্রি.পূ. ৭৩–২৮", "কণ্ব রাজবংশ ও নদীকেন্দ্রিক বাণিজ্য", "exp_05_kanva_dynasty_trade", "কণ্ব শাসনামলে নদীতীরের কাঠের গুদাম ও খেয়াঘাটে মন্ত্রী ও বণিকদের ভূর্জপত্রের হিসাব-নিকাশ, গরুর গাড়ি ও পণ্যবাহী নৌকার ব্যস্ত বাণিজ্য।"],
+      ["EXP 06", "৩৩৫–৪১৫ খ্রি.", "সমুদ্রগুপ্ত ও দ্বিতীয় চন্দ্রগুপ্ত (গুপ্ত স্বর্ণযুগ)", "exp_06_gupta_samudragupta_chandragupta2", "সাদা বেলেপাথরের খোলা উদ্যান-মণ্ডপে বীণা হাতে সমুদ্রগুপ্ত ও সোনার দিনার মুদ্রা ও জ্যোতির্বিদ্যার নথি পর্যবেক্ষণরত দ্বিতীয় চন্দ্রগুপ্ত (বিক্রমাদিত্য)।"],
+      ["EXP 07", "৪১৫–৪৫৫ খ্রি.", "প্রথম কুমারগুপ্ত ও নালন্দা বিদ্যাপীঠ", "exp_07_gupta_kumaragupta_nalanda", "নালন্দা মহাবিহারের সূচনালগ্নে প্রশস্ত পাথরের প্রাঙ্গণে বৌদ্ধ ও সংস্কৃত পণ্ডিতদের সঙ্গে গণিত, জ্যোতির্বিদ্যা ও জ্ঞানচর্চা নিয়ে আলোচনারত রাজা কুমারগুপ্ত।"],
+      ["EXP 08", "প্রাচীন বাংলা", "বাংলার চিরন্তন সংস্কৃতি: কৃষি, ধর্ম ও বাণিজ্য", "exp_08_bengal_culture_agri_religion_trade", "একই সোনালি গোধূলিতে প্রাচীন বাংলার তিনটি মূল স্তম্ভ—সবুজ ধানক্ষেত ও লাঙল-কৃষি, বটগাছের নিচে স্তূপ ও মন্দিরের শান্তিপূর্ণ সহাবস্থান, এবং নদীতীরের সাপ্তাহিক হাট ও নৌ-বাণিজ্য।"],
+    ];
+    const grid = document.getElementById('grid');
+    const video = document.getElementById('videoPlayer');
+    scenes.forEach(([num, era, title, stem, desc], idx) => {
+      const t = idx * 8;
+      const mm = String(Math.floor(t / 60)).padStart(2, '0');
+      const ss = String(t % 60).padStart(2, '0');
+      const div = document.createElement('div');
+      div.className = 'card';
+      div.innerHTML = `<img loading="lazy" src="./exp_pre_gupta/${stem}.jpg" alt="${num}" /><div class="card-body"><div class="card-meta">${mm}:${ss} · ${num} · ${era}</div><div class="card-title">${title}</div><div class="card-desc">${desc}</div></div>`;
+      div.onclick = () => { video.currentTime = t; video.play().catch(()=>{}); window.scrollTo({top: 0, behavior: 'smooth'}); };
+      grid.appendChild(div);
+    });
+  </script>
+</body>
+</html>
