@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Story of Bengal — Full Documentary (All 182 Scenes in One Video · 24m 53s)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+      background: #080a0f; color: #f3efe6; min-height: 100vh;
+      padding: 18px 14px 56px; display: flex; justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 1080px; }
+    .kicker { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #e4c68d; margin-bottom: 4px; }
+    h1 { font-size: clamp(20px, 5vw, 30px); font-weight: 700; color: #fbf7ee; margin-bottom: 6px; }
+    .sub { font-size: 13px; color: #a7adbc; margin-bottom: 14px; line-height: 1.55; }
+    .player-shell {
+      width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px;
+      overflow: hidden; box-shadow: 0 22px 60px rgba(0,0,0,0.75), 0 0 0 1px rgba(255,255,255,0.09);
+    }
+    video { width: 100%; height: 100%; display: block; background: #000; }
+    .actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      flex: 1 1 200px; display: inline-flex; justify-content: center; align-items: center;
+      padding: 12px 16px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; text-align: center;
+    }
+    .btn-primary { background: linear-gradient(135deg, #d4a654, #9f7027); color: #0b0d12; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border: 1px solid rgba(228,198,141,0.35); color: #f3efe6; }
+    h2 { font-size: 15px; color: #e4c68d; margin: 24px 0 10px; letter-spacing: 0.03em; }
+    .chapters {
+      background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px; overflow: hidden;
+    }
+    .row {
+      display: flex; align-items: center; gap: 12px; padding: 11px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.06); cursor: pointer;
+      transition: background 0.14s;
+    }
+    .row:last-child { border-bottom: none; }
+    .row:hover, .row.active { background: rgba(228,198,141,0.12); }
+    .ts {
+      min-width: 52px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px; font-weight: 700; color: #e4c68d;
+      background: rgba(228,198,141,0.12); padding: 3px 7px; border-radius: 6px; text-align: center;
+    }
+    .lbl { font-size: 13.5px; color: #f3efe6; line-height: 1.35; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">The Story of Bengal · Single Full Documentary · 182 Scenes · 24m 53s</div>
+    <h1>প্রাচীন বাংলা থেকে ১৭৬৫ — একটানা সম্পূর্ণ ভিডিও (YouTube Style)</h1>
+    <div class="sub">এখানে আলাদা চ্যাপ্টার রিলোড হবে না—সব ১৮২টি সিন জোড়া লাগিয়ে **একটি একক ভিডিও** বানানো হয়েছে। প্লে দিলেই শুরু থেকে শেষ পর্যন্ত একটানা চলবে। নিচের যেকোনো টাইমস্ট্যাম্পে ট্যাপ করলে সরাসরি সেই সময়ে চলে যাবে।</div>
+
+    <div class="player-shell">
+      <video id="videoPlayer" controls playsinline preload="metadata" poster="./scenes_118_167/scene_137_lalbagh_fort_pari_bibi_1678.jpg">
+        <source src="./the_story_of_bengal_full_documentary_720p.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="./the_story_of_bengal_full_documentary_720p.mp4" download="THE_STORY_OF_BENGAL_FULL_DOCUMENTARY_720p.mp4">⬇ Download Full Video (24m 53s MP4)</a>
+      <a class="btn btn-secondary" href="./all-scenes.html">সব গ্যালারি ও বিস্তারিত তালিকা ↗</a>
+    </div>
+
+    <h2>YouTube-style Timestamps (যেকোনো সময় ট্যাপ করে যান)</h2>
+    <div class="chapters" id="chapters"></div>
+  </div>
+
+  <script>
+    const markers = [
+      [0,    "00:00", "Scenes 001–010 · মহাশূন্য, হিমালয়, ব-দ্বীপ, অরণ্য ও বর্ষা (আপনার ভয়েসসহ)"],
+      [96,   "01:36", "Scene 011 · বর্ষার প্লাবনভূমি"],
+      [109,  "01:49", "Scene 012 · সুন্দরবন ও রয়েল বেঙ্গল টাইগার"],
+      [121,  "02:01", "Scene 013 · প্রাচীন নদীর পাড়ে ভোর"],
+      [133,  "02:13", "Scene 014 · লালমাই ও রাঢ়ের পাথরের হাতিয়ার কারিগর"],
+      [145,  "02:25", "Scenes 015–044 · আদিম সমাজ, অস্ট্রিক-দ্রাবিড়-আর্য, মহাস্থানগড়, মৌর্য ও গুপ্ত"],
+      [385,  "06:25", "EXP 01–08 · মৌর্য, অশোক, কলিঙ্গ যুদ্ধ, শুঙ্গ, কণ্ব, গুপ্ত ও বাংলার সংস্কৃতি"],
+      [449,  "07:29", "Scenes 045–074 · গৌড়, শশাঙ্ক, মাৎস্যন্যায় ও পাল সাম্রাজ্য"],
+      [689,  "11:29", "Scenes 075–086 · চন্দ্র, বর্মণ, সেন বংশ ও বখতিয়ার খলজি (১২০৪)"],
+      [785,  "13:05", "Scene 087 · ইতিহাসকারের ডেস্কে ভাবনা"],
+      [797,  "13:17", "SULT 01–07 · সুলতানি বাংলার বাদ পড়া শাসকগণ (Deep-Dive)"],
+      [853,  "14:13", "Scenes 088–117 · স্বাধীন বাংলা সুলতানি আমল (ইলিয়াস শাহী ও হুসেন শাহী)"],
+      [1093, "18:13", "Scenes 118–167 · সুরি, বারো ভূঁইয়া, মুঘল ঢাকা, নবাবী বাংলা ও পলাশী–১৭৬৫"],
+    ];
+
+    const v = document.getElementById('videoPlayer');
+    const box = document.getElementById('chapters');
+    markers.forEach(([sec, ts, label]) => {
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.dataset.sec = sec;
+      row.innerHTML = `<span class="ts">${ts}</span><span class="lbl">${label}</span>`;
+      row.onclick = () => {
+        v.currentTime = sec;
+        v.play().catch(() => {});
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      box.appendChild(row);
+    });
+
+    v.addEventListener('timeupdate', () => {
+      const t = v.currentTime;
+      let activeIdx = 0;
+      for (let i = 0; i < markers.length; i++) {
+        if (t >= markers[i][0]) activeIdx = i;
+      }
+      [...box.children].forEach((el, i) => el.classList.toggle('active', i === activeIdx));
+    });
+  </script>
+</body>
+</html>
