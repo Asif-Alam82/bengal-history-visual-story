@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Story of Bengal — Scenes 118–167 (Suri, Mughal, Baro-Bhuyans, Nawabi Bengal &amp; Plassey to 1765)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+      background: #090b10; color: #f3efe6; min-height: 100vh;
+      padding: 18px 14px 48px; display: flex; justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 1120px; }
+    .kicker { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #e4c68d; margin-bottom: 4px; }
+    h1 { font-size: clamp(20px, 5vw, 30px); font-weight: 700; color: #fbf7ee; margin-bottom: 8px; }
+    .sub { font-size: 13px; color: #a7adbc; margin-bottom: 16px; line-height: 1.55; }
+    .player-shell {
+      width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px;
+      overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,255,255,0.08);
+    }
+    video { width: 100%; height: 100%; display: block; background: #000; }
+    .actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      flex: 1 1 200px; display: inline-flex; justify-content: center; align-items: center;
+      padding: 12px 16px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; text-align: center;
+    }
+    .btn-primary { background: linear-gradient(135deg, #d4a654, #9f7027); color: #0b0d12; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border: 1px solid rgba(228,198,141,0.35); color: #f3efe6; }
+    h2 { font-size: 16px; color: #e4c68d; margin: 26px 0 12px; letter-spacing: 0.04em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+    .card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 10px; overflow: hidden; cursor: pointer; transition: border-color 0.15s, background 0.15s;
+    }
+    .card:hover, .card:active { border-color: rgba(228,198,141,0.55); background: rgba(228,198,141,0.09); }
+    .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #141821; }
+    .card-body { padding: 9px 11px 11px; }
+    .card-meta { font-size: 11px; color: #e4c68d; margin-bottom: 3px; }
+    .card-title { font-size: 13px; font-weight: 600; color: #f3efe6; line-height: 1.35; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">The Story of Bengal · Scenes 118–167 · 50 New Scenes · Real-Photo Identity Lock v2</div>
+    <h1>সুরি, আফগান, মুঘল বাংলা, নবাবী আমল ও পলাশী থেকে ব্রিটিশ যুগ (১৫৪০–১৭৬৫)</h1>
+    <div class="sub">বখতিয়ার খলজি ও সুলতানি আমলের (`084–117`) পরপরই শের শাহ সুরি, কররানি, বারো ভূঁইয়া, মুঘল ঢাকা, শায়েস্তা খান, স্বাধীন নবাবী বাংলা, সিরাজ-উদ-দৌলা, পলাশীর যুদ্ধ এবং ১৭৬৫ সালের দিওয়ানি লাভের মাধ্যমে ব্রিটিশ যুগের সূচনা। যেকোনো কার্ডে ট্যাপ করলে সরাসরি রিলে সেই দৃশ্যে চলে যাবে।</div>
+
+    <div class="player-shell">
+      <video id="videoPlayer" controls playsinline preload="metadata" poster="./scenes_118_167/scene_137_lalbagh_fort_pari_bibi_1678.jpg">
+        <source src="./the_story_of_bengal_118_167_reel_720p.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="./the_story_of_bengal_118_167_reel_720p.mp4" download="THE_STORY_OF_BENGAL_SCENES_118_167_720p.mp4">⬇ Download 6m40s Reel (720p)</a>
+      <a class="btn btn-secondary" href="./scenes-88-117.html">← Scenes 088–117 (Sultanate)</a>
+    </div>
+
+    <h2>All 50 Scenes (Tap to Play)</h2>
+    <div class="grid" id="grid"></div>
+  </div>
+  <script>
+    const scenes = [
+      ["118", "১৫৪২", "শের শাহ সুরির গ্র্যান্ড ট্রাঙ্ক রোড ও সরাইখানা", "scene_118_sher_shah_grand_trunk_road"],
+      ["119", "১৫৪৪", "রৌপ্য মুদ্রা 'রুপিয়া' ও রাজস্ব সংস্কার", "scene_119_sher_shah_silver_rupiya"],
+      ["120", "১৫৪৮", "ইসলাম শাহ সুরি ও সীমান্ত দুর্গ", "scene_120_islam_shah_suri_governor"],
+      ["121", "১৫৬৫", "তাণ্ডায় সুলাইমান খান কররানির শিবির", "scene_121_sulaiman_karrani_tanda"],
+      ["122", "১৫৭৪", "শেষ আফগান সুলতান দাউদ খান কররানি", "scene_122_daud_khan_karrani_1574"],
+      ["123", "১৫৭৫–৭৬", "তুকারই ও রাজমহলের যুদ্ধ", "scene_123_battle_of_tukaroi_1575"],
+      ["124", "১৫৮০", "বারো ভূঁইয়ার নেতা ঈসা খাঁ ও নৌবহর", "scene_124_isa_khan_baro_bhuyan_1580"],
+      ["125", "১৫৯৪", "রাজা মান সিংহ ও মুঘল নৌ-অভিযান (Observer)", "scene_125_raja_man_singh_mughal_fleet"],
+      ["126", "১৫৯৮", "কেদার রায়ের প্রতিরোধ ও নদীকেন্দ্রিক কামান", "scene_126_kedar_rai_chandradwip_1598"],
+      ["127", "১৬০৮", "মুসা খাঁ ও বর্ষার নদীযুদ্ধ", "scene_127_musa_khan_final_stand_1608"],
+      ["128", "১৬১০", "ইসলাম খান চিশতি ও মুঘল ঢাকার পত্তন", "scene_128_islam_khan_dhaka_1610"],
+      ["129", "১৬৪৪", "বড় কাটরা ও বুড়িগঙ্গার তীরবর্তী ঢাকা", "scene_129_bara_katra_dhaka_1644"],
+      ["130", "১৬৪৮", "রাজমহলে শাহ সুজা (Observer)", "scene_130_shah_shuja_terrace_1648"],
+      ["131", "১৬৬৩", "ছোট কাটরা ও ব্যস্ত ঢাকার বাজার", "scene_131_chhota_katra_bazaar_1663"],
+      ["132", "১৬৬১", "মীর জুমলার আসাম ও কোচবিহার অভিযান", "scene_132_mir_jumla_assam_march_1661"],
+      ["133", "১৬৬০", "ঢাকার রাজকীয় নওয়ারা নৌ-নির্মাণ কারখানা", "scene_133_dhaka_nowara_shipyard_1660"],
+      ["134", "১৬৫০", "মুঘল বাংলার স্বর্ণালি ধান ও কৃষি সমৃদ্ধি", "scene_134_mughal_rice_surplus_1650"],
+      ["135", "১৬৫৫", "মসলিন ও জামদানির স্বর্ণযুগ (Observer)", "scene_135_bengal_muslin_jamdani_1655"],
+      ["136", "১৬৬৪", "শায়েস্তা খানের ঢাকায় আগমন", "scene_136_shaista_khan_dhaka_1664"],
+      ["137", "১৬৭৮", "লালবাগ কেল্লা ও পরী বিবির মাজার", "scene_137_lalbagh_fort_pari_bibi_1678"],
+      ["138", "১৬৭০", "টাকায় আট মণ চাল — সস্তা শস্যের যুগ", "scene_138_low_grain_prices_1670"],
+      ["139", "১৬৬৬", "চট্টগ্রাম বিজয় ও কর্ণফুলীর নৌযুদ্ধ", "scene_139_conquest_of_chittagong_1666"],
+      ["140", "১৬৮০", "সাত গম্বুজ মসজিদ ও নৌকায় ইতিহাসকার (Observer)", "scene_140_sat_gambuj_mosque_1680"],
+      ["141", "১৬৯০", "খান মোহাম্মদ মৃধা মসজিদ শৈলী", "scene_141_khan_mridha_mosque_1690"],
+      ["142", "১৬৮৫", "হুগলিতে ইউরোপীয় বাণিজ্য কুঠি", "scene_142_hughli_european_factories_1685"],
+      ["143", "১৬৯০", "জব চার্নক ও আদি কলকাতার সূচনা", "scene_143_job_charnock_calcutta_1690"],
+      ["144", "১৬৯৫", "বাউল গান ও লোকজ সম্প্রীতির বাংলা", "scene_144_mughal_bengali_baul_culture_1695"],
+      ["145", "১৭০৪", "মুর্শিদকুলি খাঁ ও মুর্শিদাবাদ রাজধানী", "scene_145_murshid_quli_khan_1704"],
+      ["146", "১৭২৩", "কাটরা মসজিদ, মুর্শিদাবাদ (Observer)", "scene_146_katra_mosque_murshidabad_1723"],
+      ["147", "১৭২০", "জগৎ শেঠের ব্যাংক ও সিক্কা মুদ্রা", "scene_147_jagat_seth_banking_house_1720"],
+      ["148", "১৭২৭", "নবাব সুজাউদ্দিন মুহম্মদ খান", "scene_148_shuja_ud_din_muhammad_1727"],
+      ["149", "১৭৩৯", "সরফরাজ খানের দরবার ও অস্থিরতা", "scene_149_sarfaraz_khan_council_1739"],
+      ["150", "১৭৪৫", "বাংলা রক্ষায় আলীবর্দী খাঁ", "scene_150_alivardi_khan_defense_1745"],
+      ["151", "১৭৪৫", "বর্গি হামলা ও গ্রামীণ মানুষের সংগ্রাম", "scene_151_maratha_bargi_resilience_1745"],
+      ["152", "১৭৪৮", "রেশম, নীল ও শোরা রপ্তানি ঘাট", "scene_152_bengal_silk_saltpetre_trade_1748"],
+      ["153", "১৭৫০", "মোতিঝিল প্রাসাদ ও শান্ত সকাল", "scene_153_motijheel_palace_1750"],
+      ["154", "১৭৫৪", "ফোর্ট উইলিয়াম দুর্গ ও বাড়তে থাকা উত্তেজনা", "scene_154_fort_william_tensions_1754"],
+      ["155", "১৭৫৬", "মৃত্যুশয্যায় আলীবর্দী খাঁর সতর্কবার্তা", "scene_155_alivardi_warning_1756"],
+      ["156", "১৭৫৬", "তরুণ নবাব সিরাজ-উদ-দৌলা (Observer)", "scene_156_siraj_ud_daulah_throne_1756"],
+      ["157", "১৭৫৬", "কলকাতা অধিকার (জুন ১৭৫৬)", "scene_157_capture_of_calcutta_1756"],
+      ["158", "১৭৫৬", "রবার্ট ক্লাইভের রণতরী হুগলিতে প্রবেশ", "scene_158_clive_fleet_hooghly_1756"],
+      ["159", "১৭৫৭", "পলাশীর গোপন ষড়যন্ত্র ও চুক্তি", "scene_159_plassey_conspiracy_1757"],
+      ["160", "২২ জুন ১৭৫৭", "পলাশীর আম্রকাননে বৃষ্টির রাত", "scene_160_plassey_mango_grove_1757"],
+      ["161", "২৩ জুন ১৭৫৭", "পলাশীর যুদ্ধ ও হঠাৎ বর্ষা", "scene_161_battle_of_plassey_storm_1757"],
+      ["162", "২৩ জুন ১৭৫৭", "মীরজাফরের নিষ্ক্রিয় সেনাবাহিনী ও বিশ্বাসঘাতকতা", "scene_162_mir_jafar_betrayal_1757"],
+      ["163", "জুলাই ১৭৫৭", "সিরাজ-উদ-দৌলার পতন ও স্বাধীনতার অস্ত", "scene_163_fall_of_siraj_twilight_1757"],
+      ["164", "জুলাই ১৭৫৭", "মীরজাফরের অভিষেক ও কোষাগার লুণ্ঠন", "scene_164_mir_jafar_installed_1757"],
+      ["165", "১৭৬১", "মুঙ্গেরে মীর কাসিম ও অস্ত্র কারখানা", "scene_165_mir_qasim_munger_1760"],
+      ["166", "১৭৬৪", "বক্সারের যুদ্ধ (Observer)", "scene_166_battle_of_buxar_1764"],
+      ["167", "১৭৬৫", "দেওয়ানি লাভ ও ব্রিটিশ যুগের সূচনা (Historian Desk)", "scene_167_diwani_1765_historian_desk"],
+    ];
+    const grid = document.getElementById('grid');
+    const video = document.getElementById('videoPlayer');
+    scenes.forEach(([num, era, title, stem], idx) => {
+      const t = idx * 8;
+      const mm = String(Math.floor(t / 60)).padStart(2, '0');
+      const ss = String(t % 60).padStart(2, '0');
+      const div = document.createElement('div');
+      div.className = 'card';
+      div.innerHTML = `<img loading="lazy" src="./scenes_118_167/${stem}.jpg" alt="Scene ${num}" /><div class="card-body"><div class="card-meta">${mm}:${ss} · Scene ${num} · ${era}</div><div class="card-title">${title}</div></div>`;
+      div.onclick = () => { video.currentTime = t; video.play().catch(()=>{}); window.scrollTo({top: 0, behavior: 'smooth'}); };
+      grid.appendChild(div);
+    });
+  </script>
+</body>
+</html>
