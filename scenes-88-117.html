@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Story of Bengal — Scenes 088–117 (Independent Bengal Sultanate)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+      background: #090b10; color: #f3efe6; min-height: 100vh;
+      padding: 18px 14px 48px; display: flex; justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 1120px; }
+    .kicker { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #e4c68d; margin-bottom: 4px; }
+    h1 { font-size: clamp(20px, 5vw, 30px); font-weight: 700; color: #fbf7ee; margin-bottom: 8px; }
+    .sub { font-size: 13px; color: #a7adbc; margin-bottom: 16px; line-height: 1.5; }
+    .player-shell {
+      width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px;
+      overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,255,255,0.08);
+    }
+    video { width: 100%; height: 100%; display: block; background: #000; }
+    .actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      flex: 1 1 200px; display: inline-flex; justify-content: center; align-items: center;
+      padding: 12px 16px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; text-align: center;
+    }
+    .btn-primary { background: linear-gradient(135deg, #d4a654, #9f7027); color: #0b0d12; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border: 1px solid rgba(228,198,141,0.35); color: #f3efe6; }
+    h2 { font-size: 16px; color: #e4c68d; margin: 26px 0 12px; letter-spacing: 0.04em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+    .card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 10px; overflow: hidden; cursor: pointer; transition: border-color 0.15s, background 0.15s;
+    }
+    .card:hover, .card:active { border-color: rgba(228,198,141,0.55); background: rgba(228,198,141,0.09); }
+    .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #141821; }
+    .card-body { padding: 9px 11px 11px; }
+    .card-meta { font-size: 11px; color: #e4c68d; margin-bottom: 3px; }
+    .card-title { font-size: 13px; font-weight: 600; color: #f3efe6; line-height: 1.3; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">The Story of Bengal · Scenes 088–117 · 30 New Scenes · Real-Photo Identity Lock v2</div>
+    <h1>Independent Bengal Sultanate (1260–1540 CE)</h1>
+    <div class="sub">Tap any scene card below to jump straight to it inside the 4-minute continuous reel. Includes varied period-authentic staging (caravels, pit-loom weaving, cliff passes, gilded domes, stone dockyards) and exact real-photo Observer portraits.</div>
+
+    <div class="player-shell">
+      <video id="videoPlayer" controls playsinline preload="metadata" poster="./scenes_88_117/scene_112_boro_sona_mosque_nusrat_shah.jpg">
+        <source src="./the_story_of_bengal_88_117_reel_720p.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="./the_story_of_bengal_88_117_reel_720p.mp4" download="THE_STORY_OF_BENGAL_SCENES_088_117_720p.mp4">⬇ Download 4-min Reel (720p)</a>
+      <a class="btn btn-secondary" href="./scene-87.html">← Scene 087 (Historian's Study)</a>
+    </div>
+
+    <h2>All 30 Scenes (Tap to Play)</h2>
+    <div class="grid" id="grid"></div>
+  </div>
+  <script>
+    const scenes = [
+      ["088", "1260 CE", "Dasarathadeva & End of Sena Rule", "scene_088_dasarathadeva_1260"],
+      ["089", "1284 CE", "Nasiruddin Bughra Khan", "scene_089_bughra_khan_1284"],
+      ["090", "~1300 CE", "Lakhnauti & Pandua Brick Arches", "scene_090_lakhnauti_pandua_arches"],
+      ["091", "~1303 CE", "Sylhet & Sufi Spiritual Arrival", "scene_091_sylhet_sufi_arrival"],
+      ["092", "~1320 CE", "Language & Society (Observer Walking)", "scene_092_sultanate_language_society"],
+      ["093", "1338 CE", "Rise of River-Girt Sonargaon", "scene_093_rise_of_sonargaon"],
+      ["094", "1340 CE", "Fakhruddin Mubarak Shah", "scene_094_fakhruddin_mubarak_shah_1340"],
+      ["095", "1346 CE", "Ibn Battuta in Bengal", "scene_095_ibn_battuta_1346"],
+      ["096", "1352 CE", "Shamsuddin Ilyas Shah", "scene_096_ilyas_shah_unification"],
+      ["097", "~1370 CE", "Adina Mosque (Observer Arms Crossed)", "scene_097_adina_mosque_pandua"],
+      ["098", "~1400 CE", "Ghiyasuddin Azam Shah & Envoys", "scene_098_ghiyasuddin_azam_shah"],
+      ["099", "~1406 CE", "Zheng He / Ma Huan at Chittagong", "scene_099_zheng_he_ma_huan_chittagong"],
+      ["100", "~1415 CE", "Sultanate Silver Tanka Mint", "scene_100_sultanate_silver_tanka"],
+      ["101", "~1425 CE", "Eklakhi Curved Cornice", "scene_101_eklakhi_curved_cornice"],
+      ["102", "~1450 CE", "Shat Gombuj Mosque (Historian Seated)", "scene_102_shat_gombuj_bagerhat"],
+      ["103", "~1465 CE", "Sultanate Rural Prosperity", "scene_103_sultanate_rural_prosperity"],
+      ["104", "~1475 CE", "Bengali Literature Patronage", "scene_104_bengali_literature_patronage"],
+      ["105", "~1487 CE", "Habshi Unrest in Gaur", "scene_105_habshi_unrest_1487"],
+      ["106", "1494 CE", "Alauddin Hussain Shah", "scene_106_alauddin_hussain_shah_1494"],
+      ["107", "~1505 CE", "Choto Sona Mosque, Gaur", "scene_107_choto_sona_mosque_gaur"],
+      ["108", "~1510 CE", "Bengali Poets & Mangalkavya (Observer Leaning)", "scene_108_bengali_poets_mangalkavya"],
+      ["109", "~1512 CE", "Sri Chaitanya & Bhakti Movement", "scene_109_sri_chaitanya_bhakti"],
+      ["110", "~1515 CE", "Sonargaon Muslin Pit-Loom", "scene_110_muslin_silk_weavers"],
+      ["111", "1517 CE", "Portuguese Caravels at Chittagong", "scene_111_portuguese_chittagong_1517"],
+      ["112", "~1526 CE", "Boro Sona Mosque (Nusrat Shah)", "scene_112_boro_sona_mosque_nusrat_shah"],
+      ["113", "~1530 CE", "Bengali Mahabharata Scribes", "scene_113_bengali_mahabharata_scribes"],
+      ["114", "~1535 CE", "Satgaon International Port", "scene_114_satgaon_international_port"],
+      ["115", "1538 CE", "Sher Shah Suri at Teliagarhi Pass", "scene_115_sher_shah_suri_1538"],
+      ["116", "1538 CE", "Twilight of Dakhil Darwaza, Gaur", "scene_116_twilight_of_gaur_1538"],
+      ["117", "~1540 CE", "Mughal Horizon (Historian Parapet)", "scene_117_mughal_horizon_observer"],
+    ];
+    const grid = document.getElementById('grid');
+    const video = document.getElementById('videoPlayer');
+    scenes.forEach(([num, era, title, stem], idx) => {
+      const t = idx * 8;
+      const mm = String(Math.floor(t / 60)).padStart(2, '0');
+      const ss = String(t % 60).padStart(2, '0');
+      const div = document.createElement('div');
+      div.className = 'card';
+      div.innerHTML = `<img loading="lazy" src="./scenes_88_117/${stem}.jpg" alt="Scene ${num}" /><div class="card-body"><div class="card-meta">${mm}:${ss} · Scene ${num} · ${era}</div><div class="card-title">${title}</div></div>`;
+      div.onclick = () => { video.currentTime = t; video.play().catch(()=>{}); window.scrollTo({top: 0, behavior: 'smooth'}); };
+      grid.appendChild(div);
+    });
+  </script>
+</body>
+</html>
