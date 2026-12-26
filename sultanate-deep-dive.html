@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Story of Bengal — Sultanate Deep-Dive (Missing Rulers in Chronological Order)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+      background: #090b10; color: #f3efe6; min-height: 100vh;
+      padding: 18px 14px 48px; display: flex; justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 1120px; }
+    .kicker { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #e4c68d; margin-bottom: 4px; }
+    h1 { font-size: clamp(20px, 5vw, 30px); font-weight: 700; color: #fbf7ee; margin-bottom: 8px; }
+    .sub { font-size: 13px; color: #a7adbc; margin-bottom: 16px; line-height: 1.55; }
+    .player-shell {
+      width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px;
+      overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,255,255,0.08);
+    }
+    video { width: 100%; height: 100%; display: block; background: #000; }
+    .actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      flex: 1 1 200px; display: inline-flex; justify-content: center; align-items: center;
+      padding: 12px 16px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; text-align: center;
+    }
+    .btn-primary { background: linear-gradient(135deg, #d4a654, #9f7027); color: #0b0d12; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border: 1px solid rgba(228,198,141,0.35); color: #f3efe6; }
+    h2 { font-size: 16px; color: #e4c68d; margin: 26px 0 12px; letter-spacing: 0.04em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 14px; }
+    .card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 10px; overflow: hidden; cursor: pointer; transition: border-color 0.15s, background 0.15s;
+    }
+    .card:hover, .card:active { border-color: rgba(228,198,141,0.55); background: rgba(228,198,141,0.09); }
+    .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #141821; }
+    .card-body { padding: 10px 12px 13px; }
+    .card-meta { font-size: 11px; color: #e4c68d; margin-bottom: 3px; }
+    .card-title { font-size: 14px; font-weight: 700; color: #f3efe6; line-height: 1.3; margin-bottom: 6px; }
+    .card-desc { font-size: 12.5px; color: #c7ccd8; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">The Story of Bengal · Sultanate Deep-Dive Pack · 7 Chronological Scenes</div>
+    <h1>সুলতানি বাংলার বাদ পড়া শাসকগণ (১২১২–১৫৩৮ খ্রি.)</h1>
+    <div class="sub">বখতিয়ার খলজি থেকে শের শাহ সুরি পর্যন্ত যে গুরুত্বপূর্ণ শাসকদের আলাদা সিন আগে ছিল না, তাঁদের প্রত্যেকের শাসনকাল, অবদান ও আলাদা মুখাবয়ব নিয়ে ধারাবাহিকভাবে সাজানো হয়েছে। কার্ডে ট্যাপ করলে ৫৬-সেকেন্ডের রিলে সেই দৃশ্যটি চালু হবে।</div>
+
+    <div class="player-shell">
+      <video id="videoPlayer" controls playsinline preload="metadata" poster="./sult_deep_dive/sult_06_ruknuddin_barbak_shah_1465.jpg">
+        <source src="./the_story_of_bengal_sultanate_deep_dive_720p.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="./the_story_of_bengal_sultanate_deep_dive_720p.mp4" download="THE_STORY_OF_BENGAL_SULTANATE_DEEP_DIVE_720p.mp4">⬇ Download 56s Reel (720p)</a>
+      <a class="btn btn-secondary" href="./scenes-88-117.html">← Scenes 088–117 (Sultanate)</a>
+    </div>
+
+    <h2>All 7 Chronological Scenes (Tap to Play)</h2>
+    <div class="grid" id="grid"></div>
+  </div>
+  <script>
+    const scenes = [
+      ["SULT 01", "১২১২–১২২৭", "গিয়াসউদ্দিন ইওজ খলজি — বাঁধ, সড়ক ও নৌবহর", "sult_01_iwaz_khalji_1212", "বন্যার হাত থেকে লখনৌতিকে বাঁচাতে তিনি উঁচু মাটি ও ইটের বাঁধ-সড়ক (জঙ্গাল) নির্মাণ করেন এবং শক্তিশালী নৌবহর গড়ে তোলেন। হিন্দু-মুসলিম উভয় সম্প্রদায়ের সহাবস্থানে তিনি দক্ষ প্রশাসন চালু করেন।"],
+      ["SULT 02", "১২৬৮–১২৮১", "মুঘিসুদ্দিন তুঘরিল — দিল্লির বিরুদ্ধে স্বাধীনতার বিদ্রোহ", "sult_02_tughril_rebellion_1278", "দিল্লির সুলতান গিয়াসউদ্দিন বলবনের কর্তৃত্ব অস্বীকার করে তিনি স্বাধীনভাবে বাংলা শাসন করেন। জনপ্রিয় ও সাহসী এই শাসক স্থানীয় সৈন্য ও অশ্বারোহীদের নিয়ে দিল্লির সেনাবাহিনীকে একাধিকবার প্রতিহত করেন।"],
+      ["SULT 03", "১৪১৫–১৪১৮", "রাজা গণেশ — পাণ্ডুয়ার রাজদরবারে ক্ষণস্থায়ী পরিবর্তন (Observer)", "sult_03_raja_ganesha_1415", "দিনাজপুরের প্রভাবশালী জমিদার রাজা গণেশ পাণ্ডুয়ার অস্থির সময়ে ক্ষমতা গ্রহণ করে স্থানীয় অভিজাতদের সাথে সমঝোতা ও প্রশাসনিক ভারসাম্য বজায় রাখার চেষ্টা করেন।"],
+      ["SULT 04", "১৪১৫–১৪৩৩", "জালালউদ্দিন মুহম্মদ শাহ — স্থাপত্য, মুদ্রা ও কূটনীতি", "sult_04_jalaluddin_muhammad_shah_1420", "রাজা গণেশের পুত্র; ইসলাম ধর্ম গ্রহণ করে তিনি বাংলায় মসজিদ, মাদ্রাসা ও একলাখী শৈলীর বাঁকানো কার্নিশযুক্ত স্থাপত্যের বিকাশ ঘটান। চীন ও মিশরের সাথে কূটনৈতিক সম্পর্ক এবং রৌপ্য টঙ্কা মুদ্রার ব্যাপক বিস্তার তাঁর যুগের বড় অর্জন।"],
+      ["SULT 05", "১৪৩৫–১৪৫৯", "নাসিরুদ্দিন মাহমুদ শাহ — পুনরুদ্ধারকৃত ইলিয়াস শাহী শান্তি", "sult_05_nasiruddin_mahmud_shah_1442", "তাঁর দীর্ঘ ও শান্তিপূর্ণ শাসনে গৌড় পুনরায় প্রাণবন্ত হয়ে ওঠে। এই সময়েই জনকল্যাণমূলক দিঘি-পুকুর খনন, রাস্তাঘাট ও বাগেরহাটে খান জাহান আলী (রহ.)-র ঐতিহাসিক স্থাপত্যকর্ম সম্পন্ন হয়।"],
+      ["SULT 06", "১৪৫৯–১৪৭৪", "রুকনুদ্দিন বারবক শাহ — বাংলা সাহিত্যের পৃষ্ঠপোষক (Observer)", "sult_06_ruknuddin_barbak_shah_1465", "সুশাসন ও সংস্কৃতির মহান পৃষ্ঠপোষক। তিনি ‘শ্রীকৃষ্ণবিজয়’-এর কবি মালাধর বসুকে ‘গুণরাজ খাঁ’ উপাধি ও সম্মাননা প্রদান করেন এবং গৌড়ের বিখ্যাত দাখিল দরওয়াজা নির্মাণ করেন।"],
+      ["SULT 07", "১৫৩৩–১৫৩৮", "গিয়াসউদ্দিন মাহমুদ শাহ — শেষ হুসেন শাহী সুলতান", "sult_07_ghiyasuddin_mahmud_shah_1535", "হুসেন শাহী বংশের শেষ শাসক। অভ্যন্তরীণ দুর্বলতা, পর্তুগিজ বণিকদের সাথে বাণিজ্য সমঝোতা এবং পশ্চিমে শের শাহ সুরির উত্থানের মধ্যে তাঁর পতনই বাংলার স্বাধীন সুলতানি যুগের অবসান ঘটায়।"],
+    ];
+    const grid = document.getElementById('grid');
+    const video = document.getElementById('videoPlayer');
+    scenes.forEach(([num, era, title, stem, desc], idx) => {
+      const t = idx * 8;
+      const mm = String(Math.floor(t / 60)).padStart(2, '0');
+      const ss = String(t % 60).padStart(2, '0');
+      const div = document.createElement('div');
+      div.className = 'card';
+      div.innerHTML = `<img loading="lazy" src="./sult_deep_dive/${stem}.jpg" alt="${num}" /><div class="card-body"><div class="card-meta">${mm}:${ss} · ${num} · ${era}</div><div class="card-title">${title}</div><div class="card-desc">${desc}</div></div>`;
+      div.onclick = () => { video.currentTime = t; video.play().catch(()=>{}); window.scrollTo({top: 0, behavior: 'smooth'}); };
+      grid.appendChild(div);
+    });
+  </script>
+</body>
+</html>
