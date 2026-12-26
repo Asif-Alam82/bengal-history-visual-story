@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Story of Bengal — Master Linked Player (All 182 Scenes · 24m 53s)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+      background: #080a0f; color: #f3efe6; min-height: 100vh;
+      padding: 18px 14px 56px; display: flex; justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 1120px; }
+    .kicker { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #e4c68d; margin-bottom: 4px; }
+    h1 { font-size: clamp(21px, 5vw, 32px); font-weight: 700; color: #fbf7ee; margin-bottom: 6px; }
+    .sub { font-size: 13px; color: #a7adbc; margin-bottom: 14px; line-height: 1.55; }
+    .stats {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;
+    }
+    .pill {
+      font-size: 12px; color: #e4c68d; background: rgba(228,198,141,0.10);
+      border: 1px solid rgba(228,198,141,0.28); padding: 5px 11px; border-radius: 999px;
+    }
+    .now-playing {
+      font-size: 13px; font-weight: 600; color: #fbf7ee; margin-bottom: 8px;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+    }
+    .now-playing span.badge { font-size: 11px; color: #0b0d12; background: #e4c68d; padding: 2px 8px; border-radius: 6px; font-weight: 700; }
+    .player-shell {
+      width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px;
+      overflow: hidden; box-shadow: 0 20px 55px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.09);
+    }
+    video { width: 100%; height: 100%; display: block; background: #000; }
+    .controls {
+      margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    }
+    .btn {
+      padding: 10px 15px; border-radius: 10px; font-size: 13px; font-weight: 700;
+      border: 1px solid rgba(228,198,141,0.35); background: rgba(255,255,255,0.06);
+      color: #f3efe6; cursor: pointer; text-decoration: none;
+    }
+    .btn:hover { background: rgba(228,198,141,0.16); }
+    .btn-gold { background: linear-gradient(135deg, #d4a654, #9f7027); color: #0b0d12; border: none; }
+    .toggle {
+      margin-left: auto; display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12.5px; color: #cfd5e2; cursor: pointer; user-select: none;
+    }
+    h2 { font-size: 16px; color: #e4c68d; margin: 26px 0 12px; letter-spacing: 0.03em; }
+    .list { display: grid; grid-template-columns: 1fr; gap: 9px; }
+    .item {
+      display: grid; grid-template-columns: 52px 1fr auto; gap: 12px; align-items: center;
+      padding: 12px 14px; border-radius: 11px;
+      background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.08);
+      cursor: pointer; transition: border-color 0.15s, background 0.15s;
+    }
+    .item:hover { border-color: rgba(228,198,141,0.45); background: rgba(228,198,141,0.07); }
+    .item.active { border-color: #e4c68d; background: rgba(228,198,141,0.14); }
+    .idx {
+      width: 44px; height: 44px; border-radius: 9px; display: flex; align-items: center; justify-content: center;
+      background: rgba(228,198,141,0.12); color: #e4c68d; font-weight: 800; font-size: 13px;
+    }
+    .item.active .idx { background: #e4c68d; color: #0b0d12; }
+    .meta { font-size: 11px; color: #e4c68d; margin-bottom: 2px; }
+    .title { font-size: 14px; font-weight: 700; color: #f7f3ea; line-height: 1.3; }
+    .desc { font-size: 12px; color: #aab1c0; margin-top: 2px; line-height: 1.4; }
+    .right { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+    .dur { font-size: 12px; font-weight: 700; color: #e4c68d; }
+    .gal {
+      font-size: 11px; color: #cfd5e2; text-decoration: none;
+      border-bottom: 1px dashed rgba(207,213,226,0.45); padding-bottom: 1px;
+    }
+    .gal:hover { color: #e4c68d; }
+    @media (max-width: 560px) {
+      .item { grid-template-columns: 42px 1fr; }
+      .right { grid-column: 2; flex-direction: row; align-items: center; justify-content: space-between; margin-top: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">The Story of Bengal · Complete Linked Master Hub</div>
+    <h1>প্রাচীন বাংলা থেকে ১৭৬৫ (ব্রিটিশ যুগের সূচনা) — সব ১৮২টি সিন একসাথে</h1>
+    <div class="sub">ভয়েস রেকর্ডিংয়ের জন্য সব চ্যাপ্টার এক ধারাবাহিক প্লেলিস্টে যুক্ত করা হয়েছে। প্লে বাটনে ক্লিক করলে এক চ্যাপ্টার শেষে পরের চ্যাপ্টার অটো-প্লে হবে। নিচের যেকোনো চ্যাপ্টারে ট্যাপ করলে সরাসরি সেখানে চলে যাবে, আর ডানপাশের ‘গ্যালারি’ লিংকে প্রতিটি সিনের আলাদা বিবরণ দেখা যাবে।</div>
+
+    <div class="stats">
+      <div class="pill">মোট সিন: ১৮২টি</div>
+      <div class="pill">মোট সময়কাল: ২৪ মিনিট ৫৩ সেকেন্ড</div>
+      <div class="pill">১৩টি ধারাবাহিক চ্যাপ্টার</div>
+      <div class="pill">কভারেজ: মহাশূন্য ও প্রাচীন বাংলা → ১৭৬৫</div>
+    </div>
+
+    <div class="now-playing">
+      <div id="nowTitle">▶ Ch 01 · Scenes 001–010 (আপনার ভয়েসসহ)</div>
+      <span class="badge" id="nowBadge">01:36</span>
+    </div>
+
+    <div class="player-shell">
+      <video id="player" controls playsinline preload="metadata" src="./the_story_of_bengal_01_10_narrated_720p.mp4"></video>
+    </div>
+
+    <div class="controls">
+      <button class="btn" id="prevBtn">⏮ আগের চ্যাপ্টার</button>
+      <button class="btn btn-gold" id="nextBtn">পরের চ্যাপ্টার ⏭</button>
+      <button class="btn" id="voiceToggleBtn">01–10: ভয়েসসহ (SFX মোডে যান)</button>
+      <label class="toggle"><input type="checkbox" id="autoNext" checked /> অটো-প্লে পরবর্তী চ্যাপ্টার</label>
+    </div>
+
+    <h2>ধারাবাহিক প্লেলিস্ট (ভয়েস রেকর্ডিংয়ের জন্য প্রস্তুত)</h2>
+    <div class="list" id="list"></div>
+  </div>
+
+  <script>
+    let useNarrated01 = true;
+    const chapters = [
+      {
+        num: "01", era: "মহাশূন্য → প্রাচীন বাংলা", dur: "01:36",
+        title: "Scenes 001–010 · মহাশূন্য, হিমালয়, ব-দ্বীপ, অরণ্য ও বর্ষা",
+        desc: "পৃথিবী থেকে হিমালয়, গঙ্গা-ব্রহ্মপুত্র, প্রাচীন ব-দ্বীপ, বন্য হাতি ও বাংলার বর্ষা।",
+        src: () => useNarrated01 ? "./the_story_of_bengal_01_10_narrated_720p.mp4" : "./the_story_of_bengal_01_10_720p.mp4",
+        gallery: () => useNarrated01 ? "./scenes-01-10-narrated.html" : "./scenes-01-10.html"
+      },
+      {
+        num: "02", era: "প্রাগৈতিহাসিক বাংলা", dur: "00:13",
+        title: "Scene 011 · বর্ষার প্লাবনভূমি",
+        desc: "বর্ষা শেষে বেড়ে ওঠা নদীর জল ও সমতলের বিস্তার।",
+        src: () => "./scene_11_seasonal_floodplain_v2.mp4",
+        gallery: () => "./scene-11.html"
+      },
+      {
+        num: "03", era: "প্রাগৈতিহাসিক বাংলা", dur: "00:12",
+        title: "Scene 012 · সুন্দরবন ও রয়েল বেঙ্গল টাইগার",
+        desc: "ম্যানগ্রোভ অরণ্যে নীরব পর্যবেক্ষক ও বাংলার বাঘ।",
+        src: () => "./scene_12_sundarbans_tiger.mp4",
+        gallery: () => "./scene-12.html"
+      },
+      {
+        num: "04", era: "প্রাগৈতিহাসিক বাংলা", dur: "00:12",
+        title: "Scene 013 · প্রাচীন নদীর পাড়ে ভোর",
+        desc: "কুয়াশাচ্ছন্ন ভোরের নদীর ধারে বসে সময়ের প্রবাহ দেখা।",
+        src: () => "./scene_13_prehistoric_riverbank.mp4",
+        gallery: () => "./scene-13.html"
+      },
+      {
+        num: "05", era: "প্রস্তর যুগ", dur: "00:12",
+        title: "Scene 014 · লালমাই ও রাঢ়ের পাথরের হাতিয়ার কারিগর",
+        desc: "ফসিল-কাঠ ও পাথর দিয়ে আদিম মানুষের হাতিয়ার নির্মাণ।",
+        src: () => "./scene_14_lalmai_toolmakers.mp4",
+        gallery: () => "./scene-14.html"
+      },
+      {
+        num: "06", era: "১০,০০০ খ্রি.পূ. → ৫০০ খ্রি.", dur: "04:00",
+        title: "Scenes 015–044 · আদিম সমাজ, অস্ট্রিক-দ্রাবিড়-আর্য, মহাস্থানগড়, মৌর্য ও গুপ্ত",
+        desc: "শিকার, কৃষি, মৃৎশিল্প, ওয়ারী-বটেশ্বর, গঙ্গারিডাই, তাম্রলিপ্তি ও স্বাধীন বঙ্গের সূচনা।",
+        src: () => "./the_story_of_bengal_15_44_reel_720p.mp4",
+        gallery: () => "./scenes-15-44.html"
+      },
+      {
+        num: "07", era: "খ্রি.পূ. ৩২১ → ৪৫৫ খ্রি.", dur: "01:04",
+        title: "EXP 01–08 · মৌর্য, অশোক, কলিঙ্গ যুদ্ধ, শুঙ্গ, কণ্ব, গুপ্ত ও বাংলার সংস্কৃতি",
+        desc: "চন্দ্রগুপ্ত, বিন্দুসার, অশোক ও কলিঙ্গ যুদ্ধ, শুঙ্গ-কণ্ব, সমুদ্রগুপ্ত, দ্বিতীয় চন্দ্রগুপ্ত, কুমারগুপ্ত ও নালন্দা।",
+        src: () => "./the_story_of_bengal_exp_pre_gupta_720p.mp4",
+        gallery: () => "./exp-pre-gupta.html"
+      },
+      {
+        num: "08", era: "৫৫০ → ১১২০ খ্রি.", dur: "04:00",
+        title: "Scenes 045–074 · গৌড়, শশাঙ্ক, মাৎস্যন্যায় ও পাল সাম্রাজ্য",
+        desc: "জয়নাগ, শশাঙ্ক, হিউয়েন সাং, গোপাল, ধর্মপাল, সোমপুর মহাবিহার, দেবপাল, অতীশ দীপঙ্কর ও কৈবর্ত বিদ্রোহ।",
+        src: () => "./the_story_of_bengal_45_74_reel_720p.mp4",
+        gallery: () => "./scenes-45-74.html"
+      },
+      {
+        num: "09", era: "৯৩০ → ১২০৪ খ্রি.", dur: "01:36",
+        title: "Scenes 075–086 · চন্দ্র, বর্মণ, সেন বংশ ও বখতিয়ার খলজি (১২০৪)",
+        desc: "শ্রীচন্দ্র, বিজয়সেন, বল্লালসেন, লক্ষ্মণসেন ও ১২০৪ সালে মধ্যযুগের সূচনা।",
+        src: () => "./the_story_of_bengal_75_86_reel_720p.mp4",
+        gallery: () => "./scenes-75-86.html"
+      },
+      {
+        num: "10", era: "বিরতি · ইতিহাসকারের ডেস্কে", dur: "00:12",
+        title: "Scene 087 · পুরনো টেবিলে ইতিহাসকারের ভাবনা",
+        desc: "কলম মুখের কাছে নিয়ে খাতার পাতায় বাংলার ধারাবাহিক ইতিহাস পর্যালোচনা।",
+        src: () => "./scene_087_historian_study_desk.mp4",
+        gallery: () => "./scene-87.html"
+      },
+      {
+        num: "11", era: "১২১২ → ১৫৩৮ খ্রি.", dur: "00:56",
+        title: "SULT 01–07 · সুলতানি বাংলার বাদ পড়া শাসকগণ (Deep-Dive)",
+        desc: "ইওজ খলজি, তুঘরিল, রাজা গণেশ, জালালউদ্দিন, নাসিরুদ্দিন মাহমুদ, বারবক শাহ ও গিয়াসউদ্দিন মাহমুদ শাহ।",
+        src: () => "./the_story_of_bengal_sultanate_deep_dive_720p.mp4",
+        gallery: () => "./sultanate-deep-dive.html"
+      },
+      {
+        num: "12", era: "১২৬০ → ১৫৪০ খ্রি.", dur: "04:00",
+        title: "Scenes 088–117 · স্বাধীন বাংলা সুলতানি আমল (ইলিয়াস শাহী ও হুসেন শাহী)",
+        desc: "বুঘরা খান, ফখরুদ্দিন মুবারক শাহ, ইবনে বতুতা, ইলিয়াস শাহ, আদিনা, ষাট গম্বুজ, হুসেন শাহ ও শের শাহ সুরি।",
+        src: () => "./the_story_of_bengal_88_117_reel_720p.mp4",
+        gallery: () => "./scenes-88-117.html"
+      },
+      {
+        num: "13", era: "১৫৪০ → ১৭৬৫ খ্রি.", dur: "06:40",
+        title: "Scenes 118–167 · সুরি, বারো ভূঁইয়া, মুঘল ঢাকা, নবাবী বাংলা ও পলাশী–১৭৬৫",
+        desc: "ঈসা খাঁ, মুঘল ঢাকা, লালবাগ, শায়েস্তা খান, মুর্শিদকুলি, আলীবর্দী, সিরাজ-উদ-দৌলা, পলাশী, বক্সার ও দেওয়ানি লাভ।",
+        src: () => "./the_story_of_bengal_118_167_reel_720p.mp4",
+        gallery: () => "./scenes-118-167.html"
+      }
+    ];
+
+    let cur = 0;
+    const player = document.getElementById('player');
+    const list = document.getElementById('list');
+    const nowTitle = document.getElementById('nowTitle');
+    const nowBadge = document.getElementById('nowBadge');
+    const autoNext = document.getElementById('autoNext');
+    const voiceToggleBtn = document.getElementById('voiceToggleBtn');
+
+    function renderList() {
+      list.innerHTML = '';
+      chapters.forEach((ch, idx) => {
+        const div = document.createElement('div');
+        div.className = 'item' + (idx === cur ? ' active' : '');
+        const label = idx === 0 && useNarrated01 ? ' · ভয়েসসহ' : (idx === 0 ? ' · শুধু SFX' : '');
+        div.innerHTML = `
+          <div class="idx">${ch.num}</div>
+          <div>
+            <div class="meta">Chapter ${ch.num} · ${ch.era}${label}</div>
+            <div class="title">${ch.title}</div>
+            <div class="desc">${ch.desc}</div>
+          </div>
+          <div class="right">
+            <div class="dur">${ch.dur}</div>
+            <a class="gal" href="${ch.gallery()}" onclick="event.stopPropagation()">গ্যালারি ↗</a>
+          </div>
+        `;
+        div.onclick = () => playChapter(idx, true);
+        list.appendChild(div);
+      });
+    }
+
+    function playChapter(idx, autoplay) {
+      cur = Math.max(0, Math.min(chapters.length - 1, idx));
+      const ch = chapters[cur];
+      const label = cur === 0 ? (useNarrated01 ? ' (আপনার ভয়েসসহ)' : ' (শুধু SFX)') : '';
+      nowTitle.textContent = `▶ Ch ${ch.num} · ${ch.title}${label}`;
+      nowBadge.textContent = ch.dur;
+      player.src = ch.src();
+      player.load();
+      if (autoplay) player.play().catch(() => {});
+      renderList();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    player.addEventListener('ended', () => {
+      if (autoNext.checked && cur < chapters.length - 1) {
+        playChapter(cur + 1, true);
+      }
+    });
+
+    document.getElementById('prevBtn').onclick = () => { if (cur > 0) playChapter(cur - 1, true); };
+    document.getElementById('nextBtn').onclick = () => { if (cur < chapters.length - 1) playChapter(cur + 1, true); };
+    voiceToggleBtn.onclick = () => {
+      useNarrated01 = !useNarrated01;
+      voiceToggleBtn.textContent = useNarrated01 ? '01–10: ভয়েসসহ (SFX মোডে যান)' : '01–10: শুধু SFX (ভয়েসসহ মোডে যান)';
+      if (cur === 0) playChapter(0, true);
+      else renderList();
+    };
+
+    renderList();
+  </script>
+</body>
+</html>
