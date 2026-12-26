@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Story of Bengal — Scenes 001–044 Narrated (Full Voiceover Cut · 6m 25s)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+      background: #080a0f; color: #f3efe6; min-height: 100vh;
+      padding: 18px 14px 56px; display: flex; justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 1060px; }
+    .kicker { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #e4c68d; margin-bottom: 4px; }
+    h1 { font-size: clamp(20px, 5vw, 30px); font-weight: 700; color: #fbf7ee; margin-bottom: 6px; }
+    .sub { font-size: 13px; color: #a7adbc; margin-bottom: 14px; line-height: 1.55; }
+    .player-shell {
+      width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px;
+      overflow: hidden; box-shadow: 0 22px 60px rgba(0,0,0,0.75), 0 0 0 1px rgba(255,255,255,0.09);
+    }
+    video { width: 100%; height: 100%; display: block; background: #000; }
+    .actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      flex: 1 1 200px; display: inline-flex; justify-content: center; align-items: center;
+      padding: 12px 16px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; text-align: center;
+    }
+    .btn-primary { background: linear-gradient(135deg, #d4a654, #9f7027); color: #0b0d12; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border: 1px solid rgba(228,198,141,0.35); color: #f3efe6; }
+    h2 { font-size: 15px; color: #e4c68d; margin: 24px 0 10px; letter-spacing: 0.03em; }
+    .chapters {
+      background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px; overflow: hidden;
+    }
+    .row {
+      display: flex; align-items: center; gap: 12px; padding: 11px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.06); cursor: pointer;
+    }
+    .row:last-child { border-bottom: none; }
+    .row:hover, .row.active { background: rgba(228,198,141,0.12); }
+    .ts {
+      min-width: 52px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px; font-weight: 700; color: #e4c68d;
+      background: rgba(228,198,141,0.12); padding: 3px 7px; border-radius: 6px; text-align: center;
+    }
+    .lbl { font-size: 13.5px; color: #f3efe6; line-height: 1.35; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">The Story of Bengal · Scenes 001–044 Narrated · Single Continuous Cut · 6m 25s</div>
+    <h1>মহাশূন্য থেকে স্বাধীন বঙ্গ (Scenes 001–044) — আপনার ভয়েসসহ একটানা ভিডিও</h1>
+    <div class="sub">শুরু থেকে এই পর্যন্ত যতটুকু ভয়েস রেকর্ড করেছেন (`001–010` + `011–044`), সব একসাথে জোড়া লাগিয়ে **একটি একক ভিডিও** বানানো হয়েছে। প্রতিটি অংশেই ডকুমেন্টারি ভয়েস মাস্টারিং ও পরিবেশগত সাউন্ড (**sidechain ducking**) সক্রিয় আছে।</div>
+
+    <div class="player-shell">
+      <video id="videoPlayer" controls playsinline preload="metadata" poster="./scenes_15_44/scene_033_pundranagara_mahasthangarh.jpg">
+        <source src="./the_story_of_bengal_01_44_narrated_720p.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="./the_story_of_bengal_01_44_narrated_720p.mp4" download="THE_STORY_OF_BENGAL_SCENES_001_044_NARRATED_720p.mp4">⬇ Download Full 001–044 Narrated (6m 25s)</a>
+      <a class="btn btn-secondary" href="./full-documentary.html">পুরো ২৪:৫৩ ভিডিও ↗</a>
+    </div>
+
+    <h2>YouTube-style Timestamps (যেকোনো অংশে ট্যাপ করুন)</h2>
+    <div class="chapters" id="chapters"></div>
+  </div>
+  <script>
+    const markers = [
+      [0,   "00:00", "Scenes 001–010 · মহাশূন্য, হিমালয়, ব-দ্বীপ, বন্য হাতি ও বর্ষা"],
+      [96,  "01:36", "Scene 011 · বর্ষার প্লাবনভূমি"],
+      [109, "01:49", "Scene 012 · সুন্দরবন ও রয়েল বেঙ্গল টাইগার"],
+      [121, "02:01", "Scene 013 · প্রাচীন নদীর পাড়ে ভোর (Observer)"],
+      [133, "02:13", "Scene 014 · লালমাই ও রাঢ়ের পাথরের হাতিয়ার"],
+      [145, "02:25", "Scenes 015–020 · আদিম শিকার, মাছ ধরা ও বন্য ধান"],
+      [193, "03:13", "Scenes 021–026 · স্থায়ী গ্রাম, ধানচাষ, মৃৎশিল্প ও নদী-বাণিজ্য"],
+      [241, "04:01", "Scenes 027–032 · অস্ট্রিক, দ্রাবিড়, আর্য ও মহাজনপদ"],
+      [289, "04:49", "Scenes 033–038 · মহাস্থানগড়, গঙ্গারিডাই, ব্রাহ্মী লিপি, ওয়ারী-বটেশ্বর ও তাম্রলিপ্তি"],
+      [337, "05:37", "Scenes 039–044 · বৌদ্ধ সংঘ, গুপ্ত আমল, ফা-হিয়েন ও স্বাধীন বঙ্গ"],
+    ];
+    const v = document.getElementById('videoPlayer');
+    const box = document.getElementById('chapters');
+    markers.forEach(([sec, ts, label]) => {
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.innerHTML = `<span class="ts">${ts}</span><span class="lbl">${label}</span>`;
+      row.onclick = () => { v.currentTime = sec; v.play().catch(() => {}); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+      box.appendChild(row);
+    });
+    v.addEventListener('timeupdate', () => {
+      let active = 0;
+      for (let i = 0; i < markers.length; i++) if (v.currentTime >= markers[i][0]) active = i;
+      [...box.children].forEach((el, i) => el.classList.toggle('active', i === active));
+    });
+  </script>
+</body>
+</html>
