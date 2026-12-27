@@ -55,20 +55,20 @@
 </head>
 <body>
   <div class="wrap">
-    <span class="badge">Voice Clone Trial Preview</span>
-    <div class="kicker">The Story of Bengal · Scenes 075–086 · 16:9 · 24fps · -16.4 LUFS</div>
-    <h1>চন্দ্র → বর্মণ → সেন → ১২০৪ খ্রিস্টাব্দ (Cloned Voice Trial)</h1>
-    <div class="sub">আপনার Scenes 001–074-এর আসল বাংলা ভয়েস (<code>95.8 Hz</code> baritone) থেকে tone-color clone করে এই ট্রায়াল কমেন্টারি তৈরি করা হয়েছে—সাথে আছে পরিবেশগত সাউন্ড (নদী, যুদ্ধের ঢাক, অশ্বারোহী) ও সূক্ষ্ম ডকুমেন্টারি ইন্সট্রুমেন্টাল (তানপুরা ড্রোন, সেলো ও জয়দেবের দরবারে মৃদু বাঁশি)।</div>
+    <span class="badge">Voice Clone Trial v2 · kNN-VC Slow Cadence</span>
+    <div class="kicker">The Story of Bengal · Scenes 075–086 · 16:9 · 24fps · -16.1 LUFS</div>
+    <h1>চন্দ্র → বর্মণ → সেন → ১২০৪ খ্রিস্টাব্দ (Cloned Voice Trial v2)</h1>
+    <div class="sub">আপনার পাঠানো আসল র' রেকর্ডিং (<code>scene 11 to 44.mp4</code> — <code>92.9 Hz</code> baritone, ১৭,৪৯৩টি আসল বাংলা ভয়েস ফ্রেম) থেকে <strong>kNN-VC (WavLM-Large)</strong> দিয়ে ধীর, শান্ত ডকুমেন্টারি ছন্দে (<code>-10%</code> থেকে <code>-16%</code> slow pace) এই ট্রায়াল v2 তৈরি করা হয়েছে—সাথে আছে পরিবেশগত সাউন্ড ও মৃদু ডকুমেন্টারি ইন্সট্রুমেন্টাল।</div>
 
     <div class="player-shell">
       <video id="videoPlayer" controls playsinline preload="metadata" poster="./scenes_75_86/scene_079_vijayasena_sena_rise.jpg">
-        <source src="./the_story_of_bengal_75_86_trial_cloned_bn_720p.mp4" type="video/mp4" />
-        <track kind="subtitles" src="./the_story_of_bengal_75_86_trial_cloned_bn.vtt" srclang="bn" label="বাংলা" />
+        <source src="./the_story_of_bengal_75_86_trial_cloned_bn_720p.mp4?v=2" type="video/mp4" />
+        <track kind="subtitles" src="./the_story_of_bengal_75_86_trial_cloned_bn.vtt?v=2" srclang="bn" label="বাংলা" />
       </video>
     </div>
 
     <div class="actions">
-      <a class="btn btn-primary" href="./the_story_of_bengal_75_86_trial_cloned_bn_720p.mp4" download="TRIAL_SCENES_075_086_CLONED_BN_720p.mp4">⬇ Download Trial MP4 (7.3 MB)</a>
+      <a class="btn btn-primary" href="./the_story_of_bengal_75_86_trial_cloned_bn_720p.mp4?v=2" download="TRIAL_V2_SCENES_075_086_CLONED_BN_720p.mp4">⬇ Download Trial v2 MP4 (7.3 MB)</a>
       <a class="btn btn-secondary" href="./scenes-01-74-narrated.html">← Scenes 001–074 (Original Voice)</a>
       <a class="btn btn-secondary" href="./scenes-75-86.html">Original 075–086 Gallery ↗</a>
     </div>
@@ -90,14 +90,15 @@
     </div>
 
     <div class="notes">
-      <strong>ট্রায়াল সাউন্ড ডিজাইন চেকলিস্ট:</strong><br/>
-      • <strong>ভয়েস ক্লোনিং:</strong> আপনার Scenes 001–074-এর আসল ভয়েস (<code>95.8 Hz</code> baritone) থেকে OpenVoice V2 tone-color conversion + studio baritone EQ।<br/>
-      • <strong>ইন্সট্রুমেন্টাল ও SFX:</strong> উষ্ণ তানপুরা ড্রোন, নদী ও বন্দরের জলের শব্দ, ১০৪৭ ও ১২০৪-এর যুদ্ধ-দৃশ্যে মৃদু ড্রাম/টেনশন, এবং জয়দেবের দরবারে (০৮২–০৮৩) হালকা বাঁশির সুর—সবই <strong>sidechain ducking</strong>-এর মাধ্যমে ভয়েসের নিচে ব্যালেন্স করা।<br/>
-      • <strong>নিরাপত্তা:</strong> আপনার আগের কোনো বাংলা ভিডিও বা HTML ফাইল পরিবর্তন করা হয়নি—এটি সম্পূর্ণ আলাদা ট্রায়াল।
+      <strong>Trial v2 আপগ্রেড (যা ঠিক করা হয়েছে):</strong><br/>
+      • <strong>আসল র' ভয়েস থেকে kNN-VC ক্লোনিং:</strong> আপনার পাঠানো <code>scene 11 to 44.mp4</code>-এর পুরো ৬ মিনিটের পরিষ্কার বাংলা ভয়েস (<code>17,493</code> WavLM-Large ফ্রেম) থেকে সরাসরি আপনার আসল কণ্ঠ পুনর্গঠন করা হয়েছে।<br/>
+      • <strong>ধীর ও শান্ত ডকুমেন্টারি ছন্দ:</strong> প্রতিটি সিনে ১১–১৩টি শব্দ রেখে স্বাভাবিকভাবে <code>-10%</code> থেকে <code>-16%</code> স্লো পেস ও বিরতি দেওয়া হয়েছে—কোনো তাড়াহুড়ো নেই।<br/>
+      • <strong>সাউন্ড ও ইন্সট্রুমেন্টাল:</strong> উষ্ণ তানপুরা ড্রোন, নদী, যুদ্ধের মৃদু ঢাক ও জয়দেবের দরবারে হালকা বাঁশি—সবই <strong>sidechain ducking</strong>-এর মাধ্যমে ভয়েসের নিচে ব্যালেন্স করা (<code>-16.1 LUFS</code>)।<br/>
+      • <strong>নিরাপত্তা:</strong> আপনার আগের কোনো বাংলা ভিডিও বা ফাইল একদমই পরিবর্তন করা হয়নি।
     </div>
 
     <div class="meta">
-      Duration: 01:36 · Audio: Cloned Creator Bengali Commentary + Contextual SFX &amp; Instrumental (-16.4 LUFS) ·
+      Duration: 01:36 · Audio: kNN-VC Cloned Creator Bengali Voice v2 + Contextual SFX &amp; Instrumental (-16.1 LUFS) ·
       <a href="./scenes-01-11-english.html">English 001–011 ↗</a>
     </div>
   </div>
